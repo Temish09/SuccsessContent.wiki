@@ -4,10 +4,10 @@ Welcome to the }{avau by SuccsessContent wiki!
 	alt="SuccessContent Team" width="120" height="120">
 
 * [What is **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-is-avau)
-* [What is **}{avau** for?](https://github.com/gregory6316/SuccsessContent/wiki#what)
-* [What Problem Does **}{avau** Solve?](https://github.com/gregory6316/SuccsessContent/wiki#what)
-* [What Design Principles Underlie **}{avau**?](https://github.com/gregory6316/SuccsessContent/wiki#what)
-* [How Does **}{avau** Accomplish Its Goals?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+* [What is **}{avau** for?](https://github.com/Temish09/SuccsessContent/wiki#what-is-avau-for)
+* [What Problem Does **}{avau** Solve?](https://github.com/Temish09/SuccsessContent/wiki#what-problem-does-avau-solve)
+* [What Design Principles Underlie **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-design-principles-undelie-avau)
+* [How Does **}{avau** Accomplish Its Goals?](https://github.com/Temish09/SuccsessContent/wiki#how-does-avau-accompish-its-goals)
 
 ## What is **}{avau**?
 

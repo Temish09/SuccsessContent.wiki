@@ -1,6 +1,6 @@
 Welcome to the }{avau by SuccsessContent wiki!
 
-<img src = "./img/logo.png"
+<img src = "https://github.com/Temish09/SuccsessContent/blob/main/img/WelcomeScreen.PNG"
 	alt="SuccessContent Team" width="120" height="120">
 
 * [What is **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-is-avau)

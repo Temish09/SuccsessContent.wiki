@@ -9,7 +9,7 @@ Also contains two buttons:
 * Start!
 * Rate Us
 
-Start button closes the widget and starts the application.
+Start button closes the widget and starts the [application](https://github.com/Temish09/SuccsessContent/wiki/Screen).
 
 Rate Us button is implemented for mobile application, not for desktop.
 

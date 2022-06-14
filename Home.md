@@ -21,9 +21,12 @@ It can track many sides of your life, helping you in becoming the better version
 * Gather and explore your daily/mothly statistics
 
 ## What Problem Does **}{avau** Solve?
-
+**}{avau** is implemented via kivy application, allowing you to do all the daily chores you need.
+Also, it can be ported as a mobile application for android or ios, as well as desktop application
+for Windows, Linux, MacOS.
 
 ## What Design Principles Underlie **}{avau**?
+The UI Design can be found here: [https://www.figma.com/file/FXHWjqIN4tdKqDirSu9XrQ/Untitled?node-id=0%3A1]
 
 ## How Does **}{avau** Accomplish Its Goals?
 

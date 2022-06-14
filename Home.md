@@ -6,8 +6,8 @@ Welcome to the }{avau by SuccsessContent wiki!
 * [What is **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-is-avau)
 * [What is **}{avau** for?](https://github.com/Temish09/SuccsessContent/wiki#what-is-avau-for)
 * [What Problem Does **}{avau** Solve?](https://github.com/Temish09/SuccsessContent/wiki#what-problem-does-avau-solve)
-* [What Design Principles Underlie **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-design-principles-undelie-avau)
-* [How Does **}{avau** Accomplish Its Goals?](https://github.com/Temish09/SuccsessContent/wiki#how-does-avau-accompish-its-goals)
+* [What Design Principles Underlie **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-design-principles-underlie-avau)
+* [How Does **}{avau** Accomplish Its Goals?](https://github.com/Temish09/SuccsessContent/wiki#how-does-avau-accomplish-its-goals)
 
 ## What is **}{avau**?
 

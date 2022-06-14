@@ -33,7 +33,7 @@ The Storage for data is implemented via Kivy's [DictStore](https://kivy.org/doc/
 ## How Does **}{avau** Accomplish Its Goals?
 The application starts with [Welcoming Screen](https://github.com/Temish09/SuccsessContent/wiki/Welcome-Screen) and proceeds with 4 pages:
 
-* [Mood page](https://github.com/Temish09/SuccsessContent/wiki/Mood-Page)
+* Mood page
 * Sleep page
 * Food page
 * Activity page

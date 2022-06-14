@@ -31,7 +31,8 @@ The UI Design and Application's logic are implemented via [Kivy](https://github.
 The Storage for data is implemented via Kivy's [DictStore](https://kivy.org/doc/stable/api-kivy.storage.dictstore.html?highlight=dictstore#) class.
 
 ## How Does **}{avau** Accomplish Its Goals?
-**}{avau** contains 4 pages:
+The application starts with [Welcoming Screen](https://github.com/Temish09/SuccsessContent/wiki/Welcome-Screen) and proceeds with 4 pages:
+
 * [Mood page](https://github.com/Temish09/SuccsessContent/wiki/Mood-Page)
 * Sleep page
 * Food page

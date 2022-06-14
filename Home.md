@@ -1,4 +1,23 @@
-Welcome to the SuccsessContent wiki!
+Welcome to the }{avau by SuccsessContent wiki!
+
+<img src = "./img/logo.png"
+	alt="SuccessContent Team" width="120" height="120">
+
+* [What is **}{avau**?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+* [What is **}{avau** for?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+* [What Problem Does **}{avau** Solve?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+* [What Design Principles Underlie **}{avau**?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+* [How Does **}{avau** Accomplish Its Goals?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+
+## What is **}{avau**?
+
+## What is **}{avau** for?
+
+## What Problem Does **}{avau** Solve?
+
+## What Design Principles Underlie **}{avau**?
+
+## How Does **}{avau** Accomplish Its Goals?
 
 SuccsessContent offers you a professional application for tracking the habits, named "**}{avau**". 
 

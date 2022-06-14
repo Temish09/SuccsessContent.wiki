@@ -32,7 +32,7 @@ The Storage for data is implemented via Kivy's [DictStore](https://kivy.org/doc/
 
 ## How Does **}{avau** Accomplish Its Goals?
 **}{avau** contains 4 pages:
-* Mood page
+* [Mood page](https://github.com/Temish09/SuccsessContent/wiki/Mood-Page)
 * Sleep page
 * Food page
 * Activity page

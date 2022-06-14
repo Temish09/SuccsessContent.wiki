@@ -10,21 +10,20 @@ Welcome to the }{avau by SuccsessContent wiki!
 * [How Does **}{avau** Accomplish Its Goals?](https://github.com/Temish09/SuccsessContent/wiki#how-does-avau-accomplish-its-goals)
 
 ## What is **}{avau**?
+**}{avau** is a professional application for tracking the habits. 
 
 ## What is **}{avau** for?
-
-## What Problem Does **}{avau** Solve?
-
-## What Design Principles Underlie **}{avau**?
-
-## How Does **}{avau** Accomplish Its Goals?
-
-SuccsessContent offers you a professional application for tracking the habits, named "**}{avau**". 
-
-## Opportunities
-**}{avau** is professional self-imporvement mentor-app. It can track many sides of your life, helping you in becoming the better version of yourself.
+It can track many sides of your life, helping you in becoming the better version of yourself.
 
 * Make reflections of your daily life
 * Analyze your habbits
 * Analyze your sleeping
 * Gather and explore your daily/mothly statistics
+
+## What Problem Does **}{avau** Solve?
+
+
+## What Design Principles Underlie **}{avau**?
+
+## How Does **}{avau** Accomplish Its Goals?
+

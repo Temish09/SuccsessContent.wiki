@@ -13,15 +13,15 @@ Widget contains a smiley icon, today's date,
 message "Have a nice day!"
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/NiceDayWidget.PNG
-	alt="Welcome Screen" width="500" height="200">
+	alt="Welcome Screen" width="400" height="100">
 
 ## Days in a Row widget.
 Days in a Row widget shows what of the last days are marked, i.e. rated.
 Widget contains it's name and the marks for last 7 days, including current day.
 Current day is dynamically updated if current day is rated.
 
-<img src = https://github.com/Temish09/SuccsessContent/blob/main/img/DaysInRowWindget.PNG
-	alt="Welcome Screen" width="500" height="200">
+<img src = https://github.com/Temish09/SuccsessContent/blob/main/img/DaysInRowWidget.PNG
+	alt="Welcome Screen" width="400" height="100">
 
 ## Rate this day 
 Widget for rating the day. 
@@ -30,20 +30,20 @@ After the completeness of this fields user should press button "Submit" to save 
 Submiting new rating rewrites saved data for current day.
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/RateThisDateWidget.PNG
-	alt="Welcome Screen" width="500" height="200">
+	alt="Welcome Screen" width="400" height="200">
 
 ## Mood rating over 6 months widget
 Mood rating shows the users activity for last 6 months in GitHub like style.
 Every cell of the table represents the rating for that day. Also depending from rating, the cells are automatically colored. 
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/Over6MonthsWidget.PNG
-	alt="Welcome Screen" width="500" height="200">
+	alt="Welcome Screen" width="400" height="200">
 
 ## The Month widget
 The Month widget shows the calendar of the current month. Every date is clickable, showing the rate and message of that day. Current month is colored dark grey, the other months are colored light gray. The current day is colored green.
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/CurrentMonthWidget.PNG
-	alt="Welcome Screen" width="500" height="200">
+	alt="Welcome Screen" width="400" height="200">
 
 
 The Screens are one of the 4 types:
@@ -51,7 +51,10 @@ The Screens are one of the 4 types:
 * Sleep page
 * Food page
 * Activity page
+
 depending of what type of habit you want to look at and rate.
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/SideMenu.PNG
 	alt="Welcome Screen" width="500" height="500">
+
+The side menu contains 4 buttons to swith to the desired screen.

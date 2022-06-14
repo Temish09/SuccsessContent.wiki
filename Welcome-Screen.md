@@ -3,5 +3,5 @@
 The very first run of the program is accompanied by Welcoming screen.
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/WelcomeScreen.PNG
-	alt="Welcome Screen" width="120" height="120">
+	alt="Welcome Screen" width="200" height="500">
 

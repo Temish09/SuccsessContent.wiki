@@ -7,8 +7,12 @@ The very first run of the program is accompanied by Welcoming screen.
 
 The Welcome widget contains message "Welcome to }{avau"
 
-The Welcome widget contains two buttons:
+Also contains two buttons:
 * Start!
 * Rate Us
 
 Start button closes the widget and starts the application.
+
+Rate Us button is implemented for mobile application, not for desktop.
+
+And finally, the welcoming widget contains reference to developers.

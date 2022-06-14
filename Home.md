@@ -3,7 +3,7 @@ Welcome to the }{avau by SuccsessContent wiki!
 <img src = "./img/logo.png"
 	alt="SuccessContent Team" width="120" height="120">
 
-* [What is **}{avau**?](https://github.com/gregory6316/SuccsessContent/wiki#what)
+* [What is **}{avau**?](https://github.com/Temish09/SuccsessContent/wiki#what-is-avau)
 * [What is **}{avau** for?](https://github.com/gregory6316/SuccsessContent/wiki#what)
 * [What Problem Does **}{avau** Solve?](https://github.com/gregory6316/SuccsessContent/wiki#what)
 * [What Design Principles Underlie **}{avau**?](https://github.com/gregory6316/SuccsessContent/wiki#what)

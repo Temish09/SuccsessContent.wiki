@@ -26,7 +26,17 @@ Also, it can be ported as a mobile application for android or ios, as well as de
 for Windows, Linux, MacOS.
 
 ## What Design Principles Underlie **}{avau**?
-The UI Design can be found here: [https://www.figma.com/file/FXHWjqIN4tdKqDirSu9XrQ/Untitled?node-id=0%3A1]
+The UI Design can be found [Here](https://www.figma.com/file/FXHWjqIN4tdKqDirSu9XrQ/Untitled?node-id=0%3A1).
+The UI Design and Application's logic are implemented via [Kivy](https://github.com/kivy/kivy)/[KivyMD](https://github.com/kivymd/KivyMD) frameworks.
+The Storage for data is implemented via Kivy's [DictStore](https://kivy.org/doc/stable/api-kivy.storage.dictstore.html?highlight=dictstore#) class.
 
 ## How Does **}{avau** Accomplish Its Goals?
+**}{avau** contains 4 pages:
+* Mood page
+* Sleep page
+* Food page
+* Activity page
+refering to corresponding habit.
+
+Each page contains several interactable widgets, where you can fill data about your today's mood, sleep, ...
 

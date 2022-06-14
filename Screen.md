@@ -46,20 +46,19 @@ The Month widget shows the calendar of the current month. Every date is clickabl
 	alt="Welcome Screen" width="400" height="200">
 
 Pressing the day opens popup with smiley icon, depending on rating, rating itself and message for that day.
+
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/CalendarPopUp.PNG
 	alt="Welcome Screen" width="400" height="400">
 
 
-
-The Screens are one of the 4 types:
-* Mood page
-* Sleep page
-* Food page
-* Activity page
-
-depending of what type of habit you want to look at and rate.
+## Menu
+At the top left corener the one can find side menu. Pressing on the button opens side menu
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/SideMenu.PNG
 	alt="Welcome Screen" width="400" height="400">
 
-The side menu contains 4 buttons to swith to the desired screen.
+Menu offers you 4 buttons to swith the pages and choose another habit to rate.
+* Mood 
+* Sleep 
+* Food 
+* Activity 

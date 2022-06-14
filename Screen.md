@@ -45,6 +45,11 @@ The Month widget shows the calendar of the current month. Every date is clickabl
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/CurrentMonthWidget.PNG
 	alt="Welcome Screen" width="400" height="200">
 
+Pressing the day opens popup with smiley icon, depending on rating, rating itself and message for that day.
+<img src = https://github.com/Temish09/SuccsessContent/blob/main/img/CalendarPopUp.PNG
+	alt="Welcome Screen" width="400" height="400">
+
+
 
 The Screens are one of the 4 types:
 * Mood page
@@ -55,6 +60,6 @@ The Screens are one of the 4 types:
 depending of what type of habit you want to look at and rate.
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/SideMenu.PNG
-	alt="Welcome Screen" width="500" height="500">
+	alt="Welcome Screen" width="400" height="400">
 
 The side menu contains 4 buttons to swith to the desired screen.

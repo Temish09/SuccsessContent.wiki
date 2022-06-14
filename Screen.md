@@ -52,13 +52,15 @@ Pressing the day opens popup with smiley icon, depending on rating, rating itsel
 
 
 ## Menu
-At the top left corener the one can find side menu. Pressing on the button opens side menu
+At the top left corner the one can find the side menu button. Pressing that button opens side menu of the application
 
 <img src = https://github.com/Temish09/SuccsessContent/blob/main/img/SideMenu.PNG
 	alt="Welcome Screen" width="400" height="400">
 
-Menu offers you 4 buttons to swith the pages and choose another habit to rate.
+The Menu offers you 4 buttons to swith the pages and choose another habit to rate.
 * Mood 
 * Sleep 
 * Food 
 * Activity 
+
+Pressing that buttons switches the screen to it's habit. The current habit, that user stays on, is showed at the top of application near the name of app.
